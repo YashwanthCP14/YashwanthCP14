@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">🎓 Computer Scince Graduate from Bengaluru, India<br><br>💻 Passionate about Software Development, Artificial Intelligence, Machine Learning, and Data Science<br><br>🚀 Building scalable, data-driven applications using Python, Java, SQL, and Generative AI<br><br>📚 Currently exploring Backend Development, Cloud Computing, and Large Language Models (LLMs)<br><br>🎯 Seeking opportunities to build innovative software and AI-powered solutions<br><br> I enjoy transforming ideas into impactful software solutions while continuously learning emerging technologies.<br><br>⚡ Fun fact: I enjoy solving real-world problems through clean code and intelligent systems.</p>
+<p data-importer="text" align="left">🎓 Computer Scince Graduate from Bengaluru, India<br><br>💻 Passionate about Software Development, Artificial Intelligence, Machine Learning, and Data Science<br><br>🚀 Building scalable, data-driven applications using Python, Java, SQL, and Generative AI<br><br>📚 Currently exploring Backend Development, Cloud Computing, and Large Language Models (LLMs)<br><br>🎯 Seeking opportunities to build innovative software and AI-powered solutions<br><br> I enjoy transforming ideas into impactful software solutions while continuously learning emerging technologies.<br><br>⚡I enjoy solving real-world problems through clean code and intelligent systems.</p>
 
 ###
 
